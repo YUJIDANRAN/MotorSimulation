@@ -1,0 +1,10 @@
+# Simulink cache
+slprj/
+*.slxc
+*.autosave
+*.sldd.r20*
+sfprj/
+# Code generation
+*_ert_rtw/
+# Simulation data
+*.mat
